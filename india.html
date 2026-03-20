@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> India </title>
+
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+
+        <style>
+        .custom-navbar{
+            background-color: #3f9d8a;  
+        }
+
+.tag{
+background:#a7c9bd;
+padding:6px 14px;
+border-radius:20px;
+margin:4px;
+display:inline-block;
+cursor:pointer;
+}
+.tag:hover{
+background:#3f9c84;
+color:white;
+}
+.month{
+background:#8fb9a9;
+padding:5px 12px;
+border-radius:15px;
+margin:4px;
+display:inline-block;
+cursor:pointer;
+}
+.month:hover{
+background:white;
+}
+
+
+.card-img-top{
+height:210px;
+object-fit:cover;
+}
+.badge-custom{
+position:absolute;
+top:12px;
+left:12px;
+background:#3f9c84;
+color:#fff;
+padding:6px 14px;
+border-radius:20px;
+font-size:12px;
+}
+
+
+.trip-build{
+background:#f1eee8;
+}
+.title{
+color:#2a9d84;
+font-size:34px;
+font-weight:400;
+}
+.italic{
+font-style:italic;
+}
+.build-btn{
+background:#2a9d84;
+color:#fff;
+border-radius:30px;
+padding:10px 24px;
+}
+.build-btn:hover{
+background:#228a73;
+color:#fff;
+}
+        
+        </style>
+    </head>
+
+    <body>
+
+        <nav
+            class="navbar navbar-dark sticky-top top-0 w-100 px-3 px-lg-5 py-3 z-3 custom-navbar">
+
+            <a class="navbar-brand" href="#">
+                <img
+                    src="https://travelworldescape.com/wp-content/uploads/2023/10/logo_icon_white.svg"
+                    height="35">
+            </a>
+
+            <div class="d-flex align-items-center gap-3">
+                <a href="AllTrips.html"
+                    class="btn btn-light rounded-pill btn-sm d-none d-lg-inline">
+                    All trips
+                </a>
+
+                <button
+                    class="btn btn-light rounded-pill btn-sm d-none d-lg-inline"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#mobileMenu">
+                    Menu ☰
+                </button>
+
+                <button
+                    class="navbar-toggler border-0 shadow-none d-lg-none"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#mobileMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+            </div>
+        </nav>
+
+        <!-- OffCanvas Menu info -->
+        <div class="offcanvas offcanvas-end text-white"
+            tabindex="-1"
+            id="mobileMenu"
+            style="background:#3f9b83; width:300px;">
+
+            <div class="offcanvas-body d-flex flex-column pt-5">
+
+                <a href="#"
+                    class="text-warning text-decoration-none fs-5 mb-3">HOME</a>
+                <hr class="border-light">
+
+                <a href="#"
+                    class="text-white text-decoration-none fs-5 mb-3">ABOUT</a>
+                <hr class="border-light">
+
+                <div class="accordion accordion-flush" id="tripAccordion">
+
+                    <div class="accordion-item bg-transparent border-0">
+
+                        <h2 class="accordion-header">
+                            <button
+                                class="accordion-button collapsed bg-transparent text-warning fs-5 shadow-none"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#tripCollapse">
+                                TRIPS
+                            </button>
+                        </h2>
+
+                        <div id="tripCollapse"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#tripAccordion">
+
+                            <div class="accordion-body ps-3">
+
+                                <div class="mb-3">
+                                    <button
+                                        class="btn text-white w-100 text-start shadow-none"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#q1">
+                                        Where do you want to go?
+                                    </button>
+                                    <div id="q1" class="collapse ps-3 small">
+                                        Destination options here
+                                    </div>
+                                    <hr class="border-light">
+                                </div>
+
+                                <div class="mb-3">
+                                    <button
+                                        class="btn text-white w-100 text-start shadow-none"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#q2">
+                                        Who will you leave with?
+                                    </button>
+                                    <div id="q2" class="collapse ps-3 small">
+                                        Solo / Couple / Family / Friends
+                                    </div>
+                                    <hr class="border-light">
+                                </div>
+
+                                <div class="mb-3">
+                                    <button
+                                        class="btn text-white w-100 text-start shadow-none"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#q3">
+                                        What do you want to do?
+                                    </button>
+                                    <div id="q3" class="collapse ps-3 small">
+                                        Adventure / Relax / Cultural / Nature
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <a href="#"
+                    class="text-white text-decoration-none fs-5 mb-3">BLOG</a>
+                <hr class="border-light">
+
+                <a href="#"
+                    class="text-white text-decoration-none fs-5 mb-3">CONTACTS</a>
+
+            </div>
+        </div>
+
+        <section
+            class="d-flex align-items-center justify-content-center text-center text-black"
+            style="background:url('https://travelworldescape.com/wp-content/uploads/2025/03/akash-pratap-singh-jqlvceuNCsM-unsplash-scaled.jpg') center/cover no-repeat; height:400px;">
+
+            <div>
+                <p class="mb-1" style="letter-spacing:2px;"> Asia </p>
+
+                <h1 style="font-family:serif; font-size:60px;">
+                    India
+                </h1>
+            </div>
+
+        </section>
+
+        <section class="py-5">
+
+            <div class="container text-center">
+
+                <p class="mx-auto" style="max-width:900px;">
+                    India is a country of stark contrasts and ancient traditions
+                    , where culture reigns supreme. From the imperial cities of
+                    Rajasthan to the landscapes of Kerala , from the sacred
+                    temples of Varanasi to the beaches of Goa , every trip here
+                    is an adventure. You can explore the Taj Mahal , trek the
+                    Golden Triangle , experience the spirituality of the ashrams
+                    , and spot the Bengal tiger in the national parks.
+                    Sustainable tourism in India emphasizes local experiences
+                    with stays in heritage hotels and nature treks.
+                </p>
+
+                <hr class="my-5">
+
+                <h2 style="font-family:serif; font-size:48px;">
+                    All trips to <em>Costa Rica</em>
+                </h2>
+
+                <div class="my-4">
+                    <span class="tag">Journey already written</span>
+                    <span class="tag">Group travel</span>
+                    <span class="tag">100% customizable trip</span>
+                </div>
+
+                <div class="p-4 rounded-4 mx-auto"
+                    style="background:#3f9c84; max-width:900px;">
+
+                    <p class="text-white mb-3">When do you want to leave?</p>
+
+                    <span class="month">January</span>
+                    <span class="month">February</span>
+                    <span class="month">March</span>
+                    <span class="month">April</span>
+                    <span class="month">May</span>
+                    <span class="month">June</span>
+                    <span class="month">July</span>
+                    <span class="month">August</span>
+                    <span class="month">September</span>
+                    <span class="month">October</span>
+                    <span class="month">November</span>
+                    <span class="month">December</span>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+
+                <div class="row g-4">
+
+                    <!-- Card 1 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card border-0 p-3 rounded-4 h-100">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/elementor/thumbs/TWE_INDIA-scaled-r6rsvy5vkgepwkzw47vdk2yzh4j38q1ue4zl9bkhpc.jpg"
+                                    class="card-img-top rounded-4">
+                                <span class="badge-custom">Group travel<br>on
+                                    fixed dates</span>
+                            </div>
+
+                            <div class="card-body px-0">
+                                <small class="text-success">INDIA</small>
+
+                                <h6>India: Between royal fortresses and living
+                                    spirituality</h6>
+
+                                <p class="text-muted small">
+                                    11 days starting from €1725 per person<br>
+                                    (flights excluded)
+                                </p>
+
+                                <a href="#"
+                                    class="btn btn-warning rounded-pill w-100">
+                                    Find out more
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card border-0 p-3 rounded-4 h-100">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/elementor/thumbs/TWE_indiagaia-scaled-r43l23jd28g9qhkyzdx39nfgwed43t8712xveobctc.jpg"
+                                    class="card-img-top rounded-4">
+                                <span class="badge-custom">100% customizable
+                                    trip</span>
+                            </div>
+
+                            <div class="card-body px-0">
+                                <small class="text-success">INDIA</small>
+
+                                <h6>In the heart of Rajasthan, Gaia's journey to
+                                    India</h6>
+
+                                <p class="text-muted small">
+                                    9 days starting from €2360 per person<br>
+                                    (flights excluded)
+                                </p>
+
+                                <a href="#"
+                                    class="btn btn-warning rounded-pill w-100">
+                                    Find out more
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card border-0 p-3 rounded-4 h-100">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/elementor/thumbs/TWE_INDIA-scaled-r0c7n3sfrw7y5qbgu6r952uduijn1ipfuw1jave1eo.jpg"
+                                    class="card-img-top rounded-4">
+                                <span class="badge-custom">100% customizable
+                                    trip</span>
+                            </div>
+
+                            <div class="card-body px-0">
+                                <small class="text-success">INDIA</small>
+
+                                <h6>Rajasthan Essential</h6>
+
+                                <p class="text-muted small">
+                                    11 days starting from €2350 per person<br>
+                                    (flights excluded)
+                                </p>
+
+                                <a href="#"
+                                    class="btn btn-warning rounded-pill w-100">
+                                    Find out more
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card border-0 p-3 rounded-4 h-100">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/elementor/thumbs/TWE_INDIASUD-1-scaled-r0c89y97vxhucj4sfk9t8tapmnxt4oeknyve7zik68.jpg"
+                                    class="card-img-top rounded-4">
+                                <span class="badge-custom">100% customizable
+                                    trip</span>
+                            </div>
+
+                            <div class="card-body px-0">
+                                <small class="text-success">INDIA</small>
+
+                                <h6>Tamil Nadu, southern India between temples
+                                    and traditions</h6>
+
+                                <p class="text-muted small">
+                                    11 days starting from €4090 per person<br>
+                                    (flights excluded)
+                                </p>
+
+                                <a href="#"
+                                    class="btn btn-warning rounded-pill w-100">
+                                    Find out more
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card border-0 p-3 rounded-4 h-100">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/elementor/thumbs/TWE_INDIAKERALA-scaled-qzng4d0teyxpn7q2lk3gqkq5n7g8uhss8npfm8l3mo.jpg"
+                                    class="card-img-top rounded-4">
+                                <span class="badge-custom">100% customizable
+                                    trip</span>
+                            </div>
+
+                            <div class="card-body px-0">
+                                <small class="text-success">INDIA</small>
+
+                                <h6>Kerala backwaters experience</h6>
+
+                                <p class="text-muted small">
+                                    10 days starting from €2100 per person<br>
+                                    (flights excluded)
+                                </p>
+
+                                <a href="#"
+                                    class="btn btn-warning rounded-pill w-100">
+                                    Find out more
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card border-0 p-3 rounded-4 h-100">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/elementor/thumbs/india_TWE-scaled-qiou7jg3m222wq1fwocm0ozy9p2dm1tyjng0bxde3k.jpg"
+                                    class="card-img-top rounded-4">
+                                <span class="badge-custom">100% customizable
+                                    trip</span>
+                            </div>
+
+                            <div class="card-body px-0">
+                                <small class="text-success">INDIA</small>
+
+                                <h6>Jaipur cultural discovery</h6>
+
+                                <p class="text-muted small">
+                                    8 days starting from €1800 per person<br>
+                                    (flights excluded)
+                                </p>
+
+                                <a href="#"
+                                    class="btn btn-warning rounded-pill w-100">
+                                    Find out more
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="trip-build py-5">
+            <div class="container">
+
+                <h2 class="title">
+                    <span class="italic">India</span>, didn't find what you were
+                    looking for? Let's build it together!
+                </h2>
+
+                <p class="mt-4 text-muted">
+                    When you choose a tailor-made trip, we plan it step by step
+                    with our Travel Designers.
+                </p>
+
+                <p class="text-muted">
+                    It's a tailored service, requiring a greater investment than
+                    the itineraries already offered on the site.
+                    The result? <strong>An exclusive itinerary</strong>, truly
+                    tailored to you.
+                </p>
+
+                <p class="text-muted">
+                    For this reason, before starting this type of accompaniment,
+                    we require a €50 fee.
+                    This amount will then be deducted from the total cost of the
+                    trip.
+                </p>
+
+                <p class="text-muted">
+                    Ready to start dreaming? Tell us everything in the form.
+                </p>
+
+                <a href="#" class="btn build-btn mt-3">Create your trip</a>
+
+            </div>
+        </section>
+
+
+        <section class="py-5"
+            style="background:linear-gradient(to bottom,#f4f1ea 50%,#256b57 50%);">
+
+            <div class="container text-center mb-5">
+                <h2 class="fw-light" style="color:#2f8f83;">How TWE works</h2>
+            </div>
+
+            <div class="container">
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-12 col-md-4">
+                        <div
+                            class="position-relative rounded-4 overflow-hidden">
+                            <img
+                                src="https://travelworldescape.com/wp-content/uploads/2025/11/01_pexels-eliannedipp-4751277-min.jpg"
+                                class="img-fluid w-100"
+                                style="height:500px; object-fit:cover;">
+                            <div
+                                class="position-absolute bottom-0 start-0 w-100 p-4 text-white"
+                                style="background:linear-gradient(to top, rgba(0,0,0,0.7), transparent);">
+                                <h5>1. Choose the <em>perfect trip for
+                                        you</em></h5>
+                                <p class="mb-0">
+                                    You can choose between customizable
+                                    itineraries or ready-made
+                                    trips.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div
+                            class="position-relative rounded-4 overflow-hidden">
+                            <img
+                                src="https://travelworldescape.com/wp-content/uploads/2025/12/footer-tucano.jpg"
+                                class="img-fluid w-100"
+                                style="height:500px; object-fit:cover;">
+                            <div
+                                class="position-absolute bottom-0 start-0 w-100 p-4 text-white"
+                                style="background:linear-gradient(to top, rgba(0,0,0,0.7), transparent);">
+                                <h5>2. Send us your <em>request</em></h5>
+                                <p class="mb-0">
+                                    Receive a personalized quote shortly from
+                                    our experts.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div
+                            class="position-relative rounded-4 overflow-hidden">
+                            <img
+                                src="https://travelworldescape.com/wp-content/uploads/2025/11/03_pexels-nguyen-minh-tuan-1733649055-28107249-min.jpg"
+                                class="img-fluid w-100"
+                                style="height:500px; object-fit:cover;">
+                            <div
+                                class="position-absolute bottom-0 start-0 w-100 p-4 text-white"
+                                style="background:linear-gradient(to top, rgba(0,0,0,0.7), transparent);">
+                                <h5>3. Finalize and start <em>dreaming</em></h5>
+                                <p class="mb-0">
+                                    We take care of every detail while you
+                                    relax.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 text-center" style="background:#256b57;">
+
+            <div class="container">
+
+                <div class="mb-5">
+                    <img
+                        src="https://travelworldescape.com/wp-content/uploads/2025/11/logo_horizontal_white.svg"
+                        class="img-fluid" style="max-width:320px;">
+                </div>
+
+                <div class="row g-4 justify-content-center mb-5">
+
+                    <div class="col-12 col-md-4 d-flex justify-content-center">
+                        <div class="rounded-4 overflow-hidden w-100"
+                            style="background:#e9e6df; max-width:360px; min-height:270px;">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/2025/11/con_chi-min.jpg"
+                                    class="w-100"
+                                    style="height:200px; object-fit:cover;">
+                                <div
+                                    class="position-absolute top-50 start-50 translate-middle text-white fw-semibold text-center px-4"
+                                    style="transform: translate(-50%, -40%);">
+                                    Who do you want to leave with?
+                                </div>
+                            </div>
+
+                            <div class="p-4 text-center">
+                                <a href="#" class="text-dark">Couple</a> |
+                                <a href="#" class="text-dark">Family</a> |
+                                <a href="#" class="text-dark">Friends</a> |
+                                <a href="#" class="text-dark">Honeymoon</a> |
+                                <a href="#" class="text-dark">I want to join a group</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 d-flex justify-content-center">
+                        <div class="rounded-4 overflow-hidden w-100"
+                            style="background:#e9e6df; max-width:360px; min-height:270px;">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/2025/11/cosa-min.jpg"
+                                    class="w-100"
+                                    style="height:200px; object-fit:cover;">
+                                <div
+                                    class="position-absolute top-50 start-50 translate-middle text-white fw-semibold text-center px-4"
+                                    style="transform: translate(-50%, -40%);">
+                                    What do you want to do?
+                                </div>
+                            </div>
+
+                            <div class="p-4 text-center">
+                                <a href="#" class="text-dark">Safari</a> |
+                                <a href="#" class="text-dark">Culture</a> |
+                                <a href="#" class="text-dark">Sea & Nature</a> |
+                                <a href="#" class="text-dark">On the Road</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 d-flex justify-content-center">
+                        <div class="rounded-4 overflow-hidden w-100"
+                            style="background:#e9e6df; max-width:360px; min-height:270px;">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/2025/11/quando-min-1.jpg"
+                                    class="w-100"
+                                    style="height:200px; object-fit:cover;">
+                                <div
+                                    class="position-absolute top-50 start-50 translate-middle text-white fw-semibold text-center px-4"
+                                    style="transform: translate(-50%, -40%);">
+                                    When do you want to leave?
+                                </div>
+                            </div>
+
+                            <div class="p-4 text-center">
+                                <a href="#" class="text-dark">Winter</a> |
+                                <a href="#" class="text-dark">Spring</a> |
+                                <a href="#" class="text-dark">Summer</a> |
+                                <a href="#" class="text-dark">Autumn</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="text-white mb-4">
+                    <h2 class="fw-light">Sign up for our newsletter!</h2>
+                    <p>Every week we share travel tips, unique itineraries, and
+                        raise
+                        awareness about sustainability issues.
+                    </p>
+                </div>
+
+                <div class="row justify-content-center text-white mb-4">
+                    <div class="col-md-3 mb-3">
+                        <input type="text" placeholder="Name"
+                            class="form-control bg-transparent text-white border-0 border-bottom rounded-0">
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <input type="email" placeholder="E-mail"
+                            class="form-control bg-transparent text-white border-0 border-bottom rounded-0">
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <select
+                            class="form-select bg-transparent text-white border-0 border-bottom rounded-0">
+                            <option>Traveler</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div
+                    class="form-check d-flex justify-content-center align-items-center gap-2 text-white mb-4 p-0">
+                    <input class="form-check-input m-0" type="checkbox"
+                        id="consent">
+                    <label class="form-check-label mb-0 ms-2" for="consent">
+                        I consent to the processing of my personal data by TWE.
+                    </label>
+                </div>
+
+                <div class="text-center">
+                    <button class="btn rounded-pill px-5"
+                        style="background:#e9e6df; color:#256b57;">
+                        Join our community now!
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+        <footer style="background:#3b3838; color:white;" class="pt-5 pb-4">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-4">
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><a href="#"
+                                    class="text-white text-decoration-none">About</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="text-white text-decoration-none">Trips</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="text-white text-decoration-none">Blog</a></li>
+                            <li class="mb-3"><a href="#"
+                                    class="text-white text-decoration-none">Sustainability</a></li>
+                        </ul>
+
+                        <div class="mt-4">
+                            <a href="#" class="text-white me-4">General
+                                Conditions of Sale</a>
+                            <a href="#" class="text-white">Insurance</a>
+                        </div>
+                    </div>
+
+                   
+                    <div class="col-md-6 text-md-end">
+
+                        <div class="mb-3">
+                            hello@travelworldescape.com
+                        </div>
+
+                        <div class="mb-4">
+                            <i class="bi bi-instagram me-3"
+                                style="font-size:20px;"></i>
+                            <i class="bi bi-facebook"
+                                style="font-size:20px;"></i>
+                        </div>
+
+                    
+                        <div
+                            class="d-flex justify-content-md-end align-items-center gap-3 mb-4">
+                            <img
+                                src="https://travelworldescape.com/wp-content/uploads/2023/11/logo_travellife_white.svg"
+                                style="height:60px;">
+                            <button class="btn btn-light btn-sm">Privacy Policy</button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="mt-4 small">
+                    Copyright 2021-2026 Travel Escape Tour Operator Srl Società
+                    Benefit |
+                    P.IVA 05245180285 - REA: PD-454232 RC NOBIS policy
+                    n.1505002378/W -
+                    TRAVEL GUARANTEE FUND Certificate n. A/1064955/10/2021/R of
+                    Garanzia
+                    Viaggi Srl Via Nazionale 60 - Rome, tax code and VAT number
+                    13932101002,
+                    00184 Rome - www.garanziaviaggi.it.
+                </div>
+
+            </div>
+
+            <a href="#"
+                class="position-fixed bottom-0 end-0 m-4 rounded-circle d-flex justify-content-center align-items-center"
+                style="width:50px; height:50px; background:#e9e6df; color:#256b57; text-decoration:none;">
+                ↑
+            </a>  
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+</html>

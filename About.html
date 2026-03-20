@@ -1,0 +1,1494 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> About </title>
+
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+
+        <style>
+body{
+  margin:0;
+  overflow-x:hidden;
+}
+
+.custom-navbar{
+            background-color: #3f9d8a;  
+        }
+
+.hero{
+height:65vh;
+background:url('https://travelworldescape.com/wp-content/uploads/2024/01/neom-Xm1wdkNUwrY-unsplash-scaled.jpg') center/cover no-repeat;
+}
+
+.hero-overlay{
+background:rgba(0,0,0,0.4);
+}
+ 
+
+.values-section{
+  background:#f3f1ec;
+}
+.card-box{
+  background:#f6f6f6;
+  padding:35px;
+  max-width:420px;
+}
+.card-left{
+  margin-top:80px;
+}
+.values-title{
+  color:#2f8f7b;
+  font-style:italic;
+  font-size:34px;
+}
+.mission-text{
+  font-size:22px;
+  line-height:1.7;
+  color:#444;
+}
+
+
+.who-section{
+background:#f3f1ec;
+}
+.photo-1{
+width:260px;
+transform:rotate(8deg);
+margin-right:-40px;
+}
+.photo-2{
+width:260px;
+transform:rotate(-8deg);
+}
+
+
+
+.regenerative{
+  background:#f4f1ec;
+  padding:80px 10%;
+}
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:60px;
+}
+.left h1{
+  font-family: Georgia, serif;
+  font-size:60px;
+  font-weight:400;
+  line-height:1.1;
+  color:#555;
+}
+.right{
+  max-width:450px;
+}
+.star{
+  color:#2b8a78;
+  font-size:26px;
+  margin-bottom:20px;
+}
+.right p{
+  color:#666;
+  line-height:1.7;
+  font-size:15px;
+}
+.quote{
+  margin-top:80px;
+  text-align:center;
+  max-width:900px;
+  margin-left:auto;
+  margin-right:auto;
+  position:relative;
+}
+.quote-icon{
+  font-size:80px;
+  color:#ddd;
+  position:absolute;
+  left:-30px;
+  top:-20px;
+}
+.quote p{
+  font-family: Georgia, serif;
+  font-size:26px;
+  line-height:1.6;
+  color:#7a5a3a;
+}
+
+
+.mission{
+  display:flex;
+  gap:80px;
+  padding:80px 120px;
+  background:#f3efe9;
+}
+.text{
+  width:550px;
+}
+.img1{
+  width:250px;
+  height:350px;
+  object-fit:cover;
+  margin-top:120px; 
+}
+.img2{
+  width:280px;
+  height:400px;
+  object-fit:cover;
+}
+h1{
+  font-size:70px;
+  margin-bottom:20px;
+}
+p{
+  line-height:1.6;
+}
+
+
+
+
+
+.sustainability {
+  padding: 60px 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: #f3efe9;
+}
+.content {
+  width: 50%;
+  padding-right: 40px;  
+}
+.content h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+.content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #666;
+}
+.btn {
+  padding: 12px 30px;
+  background: #3a927a;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 30%;
+}
+.logo img {
+  max-width: 220px;
+}
+.logo p {
+  font-size: 14px;
+  color: #888;
+  margin-top: 10px;
+  text-align: center;
+} 
+
+
+
+
+/* .manifest {
+  padding: 60px 20px;
+  text-align: center;
+}
+.manifest h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+.manifest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.manifest-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.manifest-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter 0.3s ease;
+  filter: grayscale(100%); 
+}
+.manifest-item:hover img {
+  filter: grayscale(0%); 
+}
+.text-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.manifest-item:hover .text-overlay {
+  opacity: 1;
+}
+.text-overlay h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.text-overlay span {
+  color: #f5a623; 
+}
+.text-overlay p {
+  font-size: 14px;
+  color: #e0e0e0;
+  line-height: 1.5;
+} */
+
+
+/* Styling the card images */
+.img-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.img-hover img {
+  width: 100%;
+  transition: all 0.3s ease;
+  filter: grayscale(100%); /* Makes the image black & white */
+}
+
+.info {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 2;
+}
+
+.info h5 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.info p {
+  font-size: 14px;
+  margin-top: auto;
+}
+
+.img-hover:hover img {
+  filter: grayscale(0%); /* Remove grayscale and make it colorful on hover */
+}
+
+.highlight {
+  color: #ff9d00; /* Highlight color */
+}
+
+
+
+</style>
+    </head>
+
+    <body>
+
+        <nav
+            class="navbar navbar-dark sticky-top top-0 w-100 px-3 px-lg-5 py-3 z-3 custom-navbar">
+
+            <a class="navbar-brand" href="#">
+                <img
+                    src="https://travelworldescape.com/wp-content/uploads/2023/10/logo_icon_white.svg"
+                    height="35">
+            </a>
+
+            <div class="d-flex align-items-center gap-3">
+                <a href="AllTrips.html"
+                    class="btn btn-light rounded-pill btn-sm d-none d-lg-inline">
+                    All trips
+                </a>
+
+                <button
+                    class="btn btn-light rounded-pill btn-sm d-none d-lg-inline"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#mobileMenu">
+                    Menu ☰
+                </button>
+
+                <button
+                    class="navbar-toggler border-0 shadow-none d-lg-none"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#mobileMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+            </div>
+        </nav>
+
+        <!-- OffCanvas Menu info -->
+        <div class="offcanvas offcanvas-end text-white"
+            tabindex="-1"
+            id="mobileMenu"
+            style="background:#3f9b83; width:300px;">
+
+            <div class="offcanvas-body d-flex flex-column pt-5">
+
+                <a href="#"
+                    class="text-warning text-decoration-none fs-5 mb-3">HOME</a>
+                <hr class="border-light">
+
+                <a href="#"
+                    class="text-white text-decoration-none fs-5 mb-3">ABOUT</a>
+                <hr class="border-light">
+
+                <div class="accordion accordion-flush" id="tripAccordion">
+
+                    <div class="accordion-item bg-transparent border-0">
+
+                        <h2 class="accordion-header">
+                            <button
+                                class="accordion-button collapsed bg-transparent text-warning fs-5 shadow-none"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#tripCollapse">
+                                TRIPS
+                            </button>
+                        </h2>
+
+                        <div id="tripCollapse"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#tripAccordion">
+
+                            <div class="accordion-body ps-3">
+
+                                <div class="mb-3">
+                                    <button
+                                        class="btn text-white w-100 text-start shadow-none"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#q1">
+                                        Where do you want to go?
+                                    </button>
+                                    <div id="q1" class="collapse ps-3 small">
+                                        Destination options here
+                                    </div>
+                                    <hr class="border-light">
+                                </div>
+
+                                <div class="mb-3">
+                                    <button
+                                        class="btn text-white w-100 text-start shadow-none"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#q2">
+                                        Who will you leave with?
+                                    </button>
+                                    <div id="q2" class="collapse ps-3 small">
+                                        Solo / Couple / Family / Friends
+                                    </div>
+                                    <hr class="border-light">
+                                </div>
+
+                                <div class="mb-3">
+                                    <button
+                                        class="btn text-white w-100 text-start shadow-none"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#q3">
+                                        What do you want to do?
+                                    </button>
+                                    <div id="q3" class="collapse ps-3 small">
+                                        Adventure / Relax / Cultural / Nature
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <a href="#"
+                    class="text-white text-decoration-none fs-5 mb-3">BLOG</a>
+                <hr class="border-light">
+
+                <a href="#"
+                    class="text-white text-decoration-none fs-5 mb-3">CONTACTS</a>
+
+            </div>
+        </div>
+
+
+        <section class="hero">
+            
+            <div class="hero-overlay h-100 d-flex align-items-end justify-content-center text-center text-white pb-5">
+                <div class="container">
+                    <h1 class="display-5 fw-semibold">Travel World Escape</h1>
+                    
+                    <p class="lead">
+                        Tailor-made trips for conscious travelers: sustainability and authenticity are the true protagonists of every experience.
+                    </p>
+                
+                </div>
+            
+            </div>
+        </section>
+        
+        <section class="values-section py-5">
+
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 d-flex justify-content-center">
+                        <div class="card-box card-left">
+                            <h4>Awareness</h4>
+
+                            <p>
+                                We promote a way of traveling that is an authentic and profound
+                                experience, where cultures and traditions are discovered through
+                                honest eyes.
+                            </p>
+
+                            <p>
+                                Traveling mindfully means not only understanding who we are through
+                                encounters with different realities, but also being open to
+                                reflection and redefining our values and our worldview.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-4 text-center">
+                        <h2 class="values-title">Our values</h2>
+                    </div>
+
+
+                    <div class="col-lg-4">
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <div class="card-box">
+                                    <h4>Awareness raising</h4>
+
+                                    <p>
+                                        Our goal goes beyond simply informing; we aim to foster deeper
+                                        awareness that inspires action and understanding.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="card-box">
+                                    <h4>Sustainability</h4>
+
+                                    <p>
+                                        Sustainability includes environmental, social and economic
+                                        aspects working together.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="row mt-5">
+                    <div class="col-lg-8 mx-auto text-center">
+
+                        <p class="mission-text">
+                            Our mission: to leave the world better than we found it by enriching
+                            our travelers with sustainable and valuable experiences during
+                            their travels.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="who-section py-5">
+            <div class="container">
+
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+
+                        <p class="text-uppercase small text-secondary">Who we are</p>
+
+                        <h2 class="display-6 mb-4">
+                            Founded in 2019, TWE is a tour operator made up of a team of professionals
+                            with extensive experience in the tourism sector. TWE is us: entrepreneurs,
+                            creatives, and dreamers, united by a passion for the world and a desire to
+                            shape innovative, more concrete, and conscious tourism.
+                        </h2>
+
+                        <p class="text-muted">
+                            <u>For us, travel is both work and life.</u> We are the first to commit
+                            ourselves every day, actively participating in protecting the planet.
+                            We embrace the idea that travel is, first and foremost, an experience
+                            of connection with the destination, an opportunity to discover,
+                            firsthand, the cultural and traditional aspects of the country visited.
+                        </p>
+
+                    </div>
+
+
+                    <div class="col-lg-6 position-relative text-center mt-4 mt-lg-0">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/about-4-min.jpg"
+                        class="img-fluid shadow photo-1">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2024/01/about-5-min.jpg"
+                        class="img-fluid shadow photo-2">
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="regenerative">
+            <div class="top">
+    
+                <div class="left">
+                    <h1>Regenerative<br>tourism is our<br>mantra</h1>
+                </div>
+
+                <div class="right">
+                    <div class="star">✦</div>
+                    <p>
+                        Constantly focused on reinventing our work, we break away from
+                        traditional norms and realize we are not alone: thanks to our
+                        membership in several leading global organizations, we have
+                        established a network that allows us to connect with those who
+                        share our goals. Collaborating with various independent
+                        organizations and the academic world, we can truly be considered
+                        both a part of and a source of change.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="quote">
+                <span class="quote-icon">“</span>
+                <p>
+                    After years of traveling to the planet's most remote places and
+                    gaining valuable experience in the tourism industry, I've reached
+                    a point in my life where I'm reviewing what has been accomplished,
+                    feeling the need to look at things from a different perspective,
+                    one that's more in tune with environmental and social sustainability.
+                </p>
+            </div>
+        </section>
+
+
+        <section style="background:#f4f1ea; padding:80px 0;">
+
+            <div style="display:flex; align-items:center; gap:60px; max-width:1000px; margin:auto;">
+
+                <img src="https://travelworldescape.com/wp-content/uploads/2023/12/cristina-twe.jpg" style="width:320px;" alt="CEO">
+
+                <div style="max-width:500px; line-height:1.7; color:#555;">
+
+                    <p>
+                        This is where I asked myself how to reconcile my immense passion for travel with my deepest desire to change things.
+                    </p>
+
+                    <p>
+                        Travel World Escape today represents a concrete response to my vision. Because system-wide change must start with the individual traveler, our role is to raise awareness and provide them with the right tools to travel consciously, while together preserving the natural magic that the world holds for us.
+                    </p>
+
+                    <p style="margin-top:20px;">
+                        CRISTINA LAGANÀ, CEO OF TRAVEL WORLD ESCAPE
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="py-5" style="background-color: #fefbf2; font-family: 'Georgia', serif;">
+            <div class="container">
+
+                <h2 class="text-center mb-5" style="font-weight: 400; font-size: 2rem;">
+                    The distinctive value of <br> our journey
+                </h2>
+
+                <div class="row g-4 text-center">
+
+                    <div class="col-md-4">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2024/02/Impara-con-noi-min-150x150.png" alt="Learn with us" class="mb-3" style="width:60px; height:auto;">
+
+                        <h5>LEARN WITH US</h5>
+
+                        <p class="text-muted" style="font-size: 0.95rem;">
+                            We offer the opportunity to visit local associations and small community-run businesses, offering unique workshops to learn new arts and crafts, thus helping to support local businesses.
+                        </p>
+                    </div>
+
+
+                    <div class="col-md-4">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/11/Wild-life-min-150x150.png" alt="Wildlife lovers" class="mb-3" style="width:60px; height:auto;">
+
+                        <h5>WILDLIFE LOVERS</h5>
+
+                        <p class="text-muted" style="font-size: 0.95rem;">
+                            We organize activities that involve close contact with animals, allowing travelers to learn about them, admire them, and actively participate in their protection. We visit the best sanctuaries and places dedicated to animal protection.
+                        </p>
+                    </div>
+
+
+                    <div class="col-md-4">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/11/Vivere-la-natura-min-150x150.png" alt="Experience nature" class="mb-3" style="width:60px; height:auto;">
+
+                        <h5>EXPERIENCE NATURE</h5>
+
+                        <p class="text-muted" style="font-size: 0.95rem;">
+                            We offer unique and sophisticated excursions, all with a focus on respect for the surrounding environment. Our priority is to enjoy nature without compromising it.
+                        </p>
+                    </div>
+
+
+                    <div class="col-md-4">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/11/Cucina-Local-min-150x150.png" alt="Local cuisine" class="mb-3" style="width:60px; height:auto;">
+
+                        <h5>LOCAL CUISINE</h5>
+
+                        <p class="text-muted" style="font-size: 0.95rem;">
+                            Our carefully curated selection includes tastings, street food, local restaurants, and taverns, offering an authentic culinary experience that enriches travelers’ cultural knowledge.
+                        </p>
+                    </div>
+
+
+                    <div class="col-md-4">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/11/Tesori-min-150x150.png" alt="historical treasures" class="mb-3" style="width:60px; height:auto;">
+
+                        <h5>HISTORICAL TREASURES</h5>
+
+                        <p class="text-muted" style="font-size: 0.95rem;">
+                            We place great importance on visits to historical sites, monuments, and cultural symbols. We organize visits to minimize crowds and ensure a more authentic and memorable experience.
+                        </p>
+                    </div>
+
+
+                    <div class="col-md-4">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/11/Trasporti-min-150x150.png" alt="sustainable transport" class="mb-3" style="width:60px; height:auto;">
+
+                        <h5>SUSTAINABLE TRANSPORT</h5>
+
+                        <p class="text-muted" style="font-size: 0.95rem;">
+                            We promote sustainable mobility through walking, cycling, public transportation, and electric safaris. We are committed to minimizing environmental impact while exploring.
+                        </p>
+                    </div>
+
+
+                    <div class="col-md-4">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/11/Notti-Autentiche-min-150x150.png" alt="authentic nights" class="mb-3" style="width:60px; height:auto;">
+
+                        <h5>AUTHENTIC NIGHTS</h5>
+
+                        <p class="text-muted" style="font-size: 0.95rem;">
+                            All selected properties meet rigorous sustainability criteria. Most are managed by locals, ensuring direct benefits for the destination. On some trips, we offer the opportunity to stay with local families, opening the doors of their homes for a unique experience.
+                        </p>
+                    </div>
+
+
+                    <div class="col-md-4">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/11/Comunita-min-150x150.png" alt="In contact with the communities" class="mb-3" style="width:60px; height:auto;">
+
+                        <h5>IN CONTACT WITH THE COMMUNITIES</h5>
+
+                        <p class="text-muted" style="font-size: 0.95rem;">
+                            Experiencing the destination in close contact with local communities offers an authentic experience, allowing for full immersion in the culture and providing direct support to the community.
+                        </p>
+                    </div>
+
+
+                    <div class="col-md-4">
+
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/11/Sostenibilita-min-150x150.png" alt="Sustainability" class="mb-3" style="width:60px; height:auto;">
+
+                        <h5>SUSTAINABILITY</h5>
+
+                        <p class="text-muted" style="font-size: 0.95rem;">
+                            We want to highlight the most sustainable and regenerative elements of our trip. This could include a hotel's sustainability policy, a unique experience, our local partner's commitment to improving the destination, or a preference for low-impact transportation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        
+        
+        
+        <section class="py-5" style=" background: url('https://travelworldescape.com/wp-content/uploads/2023/12/banner-about-min.jpg') center/cover no-repeat;  color: white;  min-height: 65vh; ">
+
+            <div class="container h-100">
+
+                <div class="row h-100 align-items-center">
+
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <small>OUR VISION</small>
+
+                        <h2 style="font-weight: 400; font-size: 3rem; line-height: 1.2;">
+                            Experiences of <br>
+
+                            <span style="font-style: italic;">awareness</span>
+                        </h2>
+
+                    </div>
+
+
+                    <div class="col-md-6">
+
+                        <p style="font-size: 1.1rem;">
+                            We want the traveler to feel immersed in the destination, through more conscious experiences.
+                        </p>
+
+                        <p style="font-size: 0.95rem;">
+                            More than just simple journeys, these make the traveler an active participant in the journey, meeting the local population, protecting the endemic flora and fauna, and discovering and respecting the culture of the country they visit. The traveler cares for the context and simultaneously learns from it, appreciating its most authentic features, and taking home the most precious souvenir: an experience of awareness.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="mission">
+
+            <div class="text">
+
+                <h1>Our mission</h1>
+
+                <p>
+                    A journey that begins with CARE . A concept that represents the foundation and purpose of every one of our journeys: imagining a new traveler. The Regenerative Tourism we promote extends the very concept of sustainability and travel, facilitating inclusive and useful actions to concretely improve the host destination.
+                </p>
+
+                <p>
+                    A "global journey" that involves us all, with the goal of leaving every place better than we found it, through sensitivity and protection of environmental and socio-cultural aspects. We are constantly seeking new locations and solutions that develop investment opportunities for current and future generations.
+                </p>
+
+                <p>
+                    CARE is a meaning that belongs to us, where each letter expresses a value; CARE stands for Community, Environment, Respect, Equity.
+                </p>
+            </div>
+
+            <img class="img1" src="https://travelworldescape.com/wp-content/uploads/2023/12/about-3-min-1.jpg" alt="">
+            <img class="img2" src="https://travelworldescape.com/wp-content/uploads/2023/12/about-2-min-1.jpg" alt="">
+
+        </section>
+
+
+
+
+        <section class="py-5 bg-light">
+
+            <div class="container">
+                <div class="row text-start">
+
+                    
+                    <div class="col-md-3 mb-4">
+                        <h5 class="fw-semibold"><strong>CARE</strong> Community</h5>
+
+                        <p class="mt-3 small">
+                            The well-being of a community is a fundamental obligation for everyone.
+                        </p>
+
+                        <p class="small">
+                            People matter and share the right to have their basic needs met.
+                            Tourism can be a tool for enriching host communities, making them
+                            stronger by preserving their identity and transmitting it over time.
+                        </p>
+                    </div>
+
+                    
+                    <div class="col-md-3 mb-4">
+                        <h5 class="fw-semibold letter-space">
+                            C A R E <br>
+                            <strong>A</strong> mbient
+                        </h5>
+
+                        <p class="mt-3 small">
+                            Preserving the biodiversity of an ecosystem is the wisest and most far-sighted path.
+                        </p>
+
+                        <p class="small">
+                            Caring for the natural environment has always been an integral part of human life and our planet.
+                            This is why we choose tools that mitigate climate impacts, reducing transportation emissions
+                            and promoting the circular use of land resources.
+                        </p>
+                    </div>
+
+                    
+                    <div class="col-md-3 mb-4">
+                        <h5 class="fw-semibold">
+                            CAR E <strong>Respect</strong>
+                        </h5>
+
+                        <p class="mt-3 small">
+                            Respecting cultural differences to understand our future.
+                        </p>
+
+                        <p class="small">
+                            Understanding the differences and similarities between cultures fosters understanding
+                            and fosters connections between peoples. Therefore, regulating the number of visitors
+                            can improve the quality of the visit, facilitating the blending of cultural identities
+                            without disrupting existing communities.
+                        </p>
+                    </div>
+
+                    
+                    <div class="col-md-3 mb-4">
+                        <h5 class="fw-semibold letter-space">
+                            CAR E <br>
+                            <strong>E</strong> quità
+                        </h5>
+
+                        <p class="mt-3 small">
+                            A fair distribution of benefits for the benefit of local communities.
+                        </p>
+
+                        <p class="small">
+                            We encourage tourism businesses that operate with fairness and transparency.
+                            Our choices support small local businesses, fostering a redistribution of wealth
+                            and improving local supply chains that offer superior products and experiences.
+                        </p>
+                    </div>
+
+                </div>
+
+                
+                <div class="text-center mt-4">
+
+                    <a href="#" class="btn btn-success px-5 rounded-pill">
+                        OUR ITINERARIES
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <section class="sustainability">
+
+            <div class="content">
+
+                <h2>Sustainability policy</h2>
+
+                <p>We are Travelife Certified, having obtained the leading international sustainability certification in the travel industry. The essence of our mission, defined by the acronym "CARE," is to promote regenerative and sustainable tourism that encompasses every aspect of travel.</p>
+
+                <p>Our company is committed to sustainable growth, recognizing that the environment, communities, and cultures in which we operate are fundamental pillars of our success. Our policy is integrated into the creation of our products and permeates all our operations, involving not only the entire team but also our external partners and suppliers, whenever possible.</p>
+
+                <button class="btn">SEE THE FULL POLICY</button>
+
+            </div>
+
+            <div class="logo">
+
+                <img src="https://travelworldescape.com/wp-content/uploads/2023/12/logo_travellife_color.svg" alt="Travelife Certified">
+
+                <p>Travelife CERTIFIED Excellence in sustainability</p>
+
+            </div>
+
+        </section>
+
+
+
+
+
+
+
+
+        <!-- <section class="manifest">
+            <h2>Manifest</h2>
+
+            
+            <div class="manifest-grid"> -->
+
+                <!-- img 1 -->
+                <!-- <div class="manifest-item">
+                    <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-1-min.jpg" alt="Image 1">
+
+                    <div class="text-overlay">
+
+                        <h3>01. Value at <span>time</span></h3>
+
+                        <p>Travel during less crowded periods, because finding the right timing is essential to appreciate the discovery.</p>
+
+                    </div>
+
+                </div> -->
+
+                <!-- img 2 -->
+                <!-- <div class="manifest-item">
+                    <img src="path_to_image2.jpg" alt="Image 2">
+
+                    <div class="text-overlay">
+
+                        <h3>02. Few but <span>good</span></h3>
+
+                        <p>Choosing the right team can make a difference; we prefer to start with small, select, and cohesive groups.</p>
+
+                    </div>
+
+                </div> -->
+
+
+                <!-- Only img -->
+                <!-- <div class="manifest-item">
+                    <img src="path_to_image3.jpg" alt="Image 3">
+
+                </div> -->
+
+
+                <!-- img 3 -->
+                <!-- <div class="manifest-item">
+                    <img src="path_to_image3.jpg" alt="Image 3">
+
+                    <div class="text-overlay">
+
+                        <h3>03. Start from <span>here</span></h3>
+
+                        <p>We are constantly seeking valuable local partners to provide concrete support to the destination and ensure fair distribution of benefits locally.</p>
+
+                    </div>
+
+                </div> -->
+
+
+                <!-- img 4 -->
+                <!-- <div class="manifest-item">
+                    <img src="path_to_image3.jpg" alt="Image 3">
+
+                    <div class="text-overlay">
+
+                        <h3>04.With those who know how to do it <span>here</span></h3>
+
+                        <p>We select hotels and airlines that prioritize proven practices and always strive for greater sustainability.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section> -->
+
+
+
+        <section class="container py-5">
+
+            <h2 class="text-center mb-5">Manifest</h2>
+
+            <div class="row">
+
+                <!-- Img 1 -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-1-min.jpg" class="img-fluid" alt="Image 1">
+
+                        <div class="info">
+                            <h5>01. Value at <span class="highlight">time</span></h5>
+                            <p>Travel during less crowded periods, because finding the right timing is essential to appreciate the discovery.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Img 2 -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-2-min.jpg" class="img-fluid" alt="Image 2">
+
+                        <div class="info">
+                            <h5>02. Few but <span class="highlight">good</span></h5>
+                            <p>Choosing the right team can make a difference; we prefer to start with small, select, and cohesive groups.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Only Img -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-random-1-min.jpg" class="img-fluid" alt="Image ">
+
+                    </div>
+                </div>
+
+ 
+
+                <!-- Img 3 -->
+                 <div class="col-md-3 mb-4">
+                     <div class="img-hover">
+                         <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-3-min.jpg" class="img-fluid" alt="Image 3">
+ 
+                         <div class="info">
+                            <h5>03. Start from <span class="highlight">here</span></h5>
+                            <p>We are constantly seeking valuable local partners to provide concrete support to the destination and ensure fair distribution of benefits locally.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Img 4 -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-4-min.jpg" class="img-fluid" alt="Image 4">
+
+                        <div class="info">
+                            <h5>04. With those who <span class="highlight">know how to do it</span></h5>
+                            <p>We select hotels and airlines that prioritize proven practices and always strive for greater sustainability.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Img 5 -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-5-min.jpg" class="img-fluid" alt="Image 5">
+
+                        <div class="info">
+                            <h5>05. Telling the <span class="highlight">territory</span></h5>
+                            <p>We can build value by visiting and directly promoting small businesses, communities, or lesser-known local businesses.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Img 6 -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-6-min.jpg" class="img-fluid" alt="Image 6">
+
+                        <div class="info">
+                            <h5>06. Think <span class="highlight"> big </span></h5>
+                            <p>Act with foresight and inclusiveness, to promote the prosperity of current and future generations.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Img 7 -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-7-min.jpg" class="img-fluid" alt="Image 7">
+
+                        <div class="info">
+                            <h5>07. Eternally <span class="highlight">grateful</span></h5>
+                            <p>We suggest the most appropriate behaviors with indications relating to the context and the reference culture.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Img 8 -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-8-min.jpg" class="img-fluid" alt="Image 8">
+
+                        <div class="info">
+                            <h5>08. Careful <span class="highlight">information</span></h5>
+                            <p>We reject and condemn all forms of social injustice, from exploitation to hunting, from poaching to pollution.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Only Img -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-random-2-min.jpg" class="img-fluid" alt="Image ">
+                    </div>
+                </div>
+
+
+
+                <!-- Img 9 -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-9-min.jpg" class="img-fluid" alt="Image 9">
+
+                        <div class="info">
+                            <h5>09. Responsible <span class="highlight">consumption</span></h5>
+                            <p>We favor the use of recyclable materials, avoiding the use of single-use plastic as much as possible.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Img 10 -->
+                <div class="col-md-3 mb-4">
+                    <div class="img-hover">
+                        <img src="https://travelworldescape.com/wp-content/uploads/2023/12/twe-manifesto-10-min.jpg" class="img-fluid" alt="Image 10">
+
+                        <div class="info">
+                            <h5>10. Give <span class="highlight">inspiration</span></h5>
+                            <p>To sensitize the traveler and make him aware, to share a dream with determination and willpower.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <section class="py-5" style="background:linear-gradient(to bottom,#ffffff 50%,#256b57 50%);">
+
+            <div class="container text-center mb-5">
+                <h2 class="fw-light" style="color:#2f8f83;">How TWE works</h2>
+            </div>
+
+            <div class="container">
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-12 col-md-4">
+                        <div
+                            class="position-relative rounded-4 overflow-hidden">
+                            <img
+                                src="https://travelworldescape.com/wp-content/uploads/2025/11/01_pexels-eliannedipp-4751277-min.jpg"
+                                class="img-fluid w-100"
+                                style="height:500px; object-fit:cover;">
+                            <div
+                                class="position-absolute bottom-0 start-0 w-100 p-4 text-white"
+                                style="background:linear-gradient(to top, rgba(0,0,0,0.7), transparent);">
+                                <h5>1. Choose the <em>perfect trip for
+                                        you</em></h5>
+                                <p class="mb-0">
+                                    You can choose between customizable
+                                    itineraries or ready-made
+                                    trips.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div
+                            class="position-relative rounded-4 overflow-hidden">
+                            <img
+                                src="https://travelworldescape.com/wp-content/uploads/2025/12/footer-tucano.jpg"
+                                class="img-fluid w-100"
+                                style="height:500px; object-fit:cover;">
+                            <div
+                                class="position-absolute bottom-0 start-0 w-100 p-4 text-white"
+                                style="background:linear-gradient(to top, rgba(0,0,0,0.7), transparent);">
+                                <h5>2. Send us your <em>request</em></h5>
+                                <p class="mb-0">
+                                    Receive a personalized quote shortly from
+                                    our experts.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div
+                            class="position-relative rounded-4 overflow-hidden">
+                            <img
+                                src="https://travelworldescape.com/wp-content/uploads/2025/11/03_pexels-nguyen-minh-tuan-1733649055-28107249-min.jpg"
+                                class="img-fluid w-100"
+                                style="height:500px; object-fit:cover;">
+                            <div
+                                class="position-absolute bottom-0 start-0 w-100 p-4 text-white"
+                                style="background:linear-gradient(to top, rgba(0,0,0,0.7), transparent);">
+                                <h5>3. Finalize and start <em>dreaming</em></h5>
+                                <p class="mb-0">
+                                    We take care of every detail while you
+                                    relax.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section class="py-5 text-center" style="background:#256b57;">
+
+            <div class="container">
+
+                <div class="mb-5">
+                    <img
+                        src="https://travelworldescape.com/wp-content/uploads/2025/11/logo_horizontal_white.svg"
+                        class="img-fluid" style="max-width:320px;">
+                </div>
+
+                <div class="row g-4 justify-content-center mb-5">
+
+                    <div class="col-12 col-md-4 d-flex justify-content-center">
+                        <div class="rounded-4 overflow-hidden w-100"
+                            style="background:#e9e6df; max-width:360px; min-height:270px;">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/2025/11/con_chi-min.jpg"
+                                    class="w-100"
+                                    style="height:200px; object-fit:cover;">
+                                <div
+                                    class="position-absolute top-50 start-50 translate-middle text-white fw-semibold text-center px-4"
+                                    style="transform: translate(-50%, -40%);">
+                                    Who do you want to leave with?
+                                </div>
+                            </div>
+
+                            <div class="p-4 text-center">
+                                <a href="#" class="text-dark">Couple</a> |
+                                <a href="#" class="text-dark">Family</a> |
+                                <a href="#" class="text-dark">Friends</a> |
+                                <a href="#" class="text-dark">Honeymoon</a> |
+                                <a href="#" class="text-dark">I want to join a group</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 d-flex justify-content-center">
+                        <div class="rounded-4 overflow-hidden w-100"
+                            style="background:#e9e6df; max-width:360px; min-height:270px;">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/2025/11/cosa-min.jpg"
+                                    class="w-100"
+                                    style="height:200px; object-fit:cover;">
+                                <div
+                                    class="position-absolute top-50 start-50 translate-middle text-white fw-semibold text-center px-4"
+                                    style="transform: translate(-50%, -40%);">
+                                    What do you want to do?
+                                </div>
+                            </div>
+
+                            <div class="p-4 text-center">
+                                <a href="#" class="text-dark">Safari</a> |
+                                <a href="#" class="text-dark">Culture</a> |
+                                <a href="#" class="text-dark">Sea & Nature</a> |
+                                <a href="#" class="text-dark">On the Road</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 d-flex justify-content-center">
+                        <div class="rounded-4 overflow-hidden w-100"
+                            style="background:#e9e6df; max-width:360px; min-height:270px;">
+
+                            <div class="position-relative">
+                                <img
+                                    src="https://travelworldescape.com/wp-content/uploads/2025/11/quando-min-1.jpg"
+                                    class="w-100"
+                                    style="height:200px; object-fit:cover;">
+                                <div
+                                    class="position-absolute top-50 start-50 translate-middle text-white fw-semibold text-center px-4"
+                                    style="transform: translate(-50%, -40%);">
+                                    When do you want to leave?
+                                </div>
+                            </div>
+
+                            <div class="p-4 text-center">
+                                <a href="#" class="text-dark">Winter</a> |
+                                <a href="#" class="text-dark">Spring</a> |
+                                <a href="#" class="text-dark">Summer</a> |
+                                <a href="#" class="text-dark">Autumn</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="text-white mb-4">
+                    <h2 class="fw-light">Sign up for our newsletter!</h2>
+                    <p>Every week we share travel tips, unique itineraries, and
+                        raise
+                        awareness about sustainability issues.
+                    </p>
+                </div>
+
+                <div class="row justify-content-center text-white mb-4">
+                    <div class="col-md-3 mb-3">
+                        <input type="text" placeholder="Name"
+                            class="form-control bg-transparent text-white border-0 border-bottom rounded-0">
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <input type="email" placeholder="E-mail"
+                            class="form-control bg-transparent text-white border-0 border-bottom rounded-0">
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <select
+                            class="form-select bg-transparent text-white border-0 border-bottom rounded-0">
+                            <option>Traveler</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div
+                    class="form-check d-flex justify-content-center align-items-center gap-2 text-white mb-4 p-0">
+                    <input class="form-check-input m-0" type="checkbox"
+                        id="consent">
+                    <label class="form-check-label mb-0 ms-2" for="consent">
+                        I consent to the processing of my personal data by TWE.
+                    </label>
+                </div>
+
+                <div class="text-center">
+                    <button class="btn rounded-pill px-5"
+                        style="background:#e9e6df; color:#256b57;">
+                        Join our community now!
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        
+
+
+
+        <footer style="background:#3b3838; color:white;" class="pt-5 pb-4">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-4">
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><a href="#"
+                                    class="text-white text-decoration-none">About</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="text-white text-decoration-none">Trips</a></li>
+                            <li class="mb-2"><a href="#"
+                                    class="text-white text-decoration-none">Blog</a></li>
+                            <li class="mb-3"><a href="#"
+                                    class="text-white text-decoration-none">Sustainability</a></li>
+                        </ul>
+
+                        <div class="mt-4">
+                            <a href="#" class="text-white me-4">General
+                                Conditions of Sale</a>
+                            <a href="#" class="text-white">Insurance</a>
+                        </div>
+                    </div>
+
+                   
+                    <div class="col-md-6 text-md-end">
+
+                        <div class="mb-3">
+                            hello@travelworldescape.com
+                        </div>
+
+                        <div class="mb-4">
+                            <i class="bi bi-instagram me-3"
+                                style="font-size:20px;"></i>
+                            <i class="bi bi-facebook"
+                                style="font-size:20px;"></i>
+                        </div>
+
+                    
+                        <div
+                            class="d-flex justify-content-md-end align-items-center gap-3 mb-4">
+                            <img
+                                src="https://travelworldescape.com/wp-content/uploads/2023/11/logo_travellife_white.svg"
+                                style="height:60px;">
+                            <button class="btn btn-light btn-sm">Privacy Policy</button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="mt-4 small">
+                    Copyright 2021-2026 Travel Escape Tour Operator Srl Società
+                    Benefit |
+                    P.IVA 05245180285 - REA: PD-454232 RC NOBIS policy
+                    n.1505002378/W -
+                    TRAVEL GUARANTEE FUND Certificate n. A/1064955/10/2021/R of
+                    Garanzia
+                    Viaggi Srl Via Nazionale 60 - Rome, tax code and VAT number
+                    13932101002,
+                    00184 Rome - www.garanziaviaggi.it.
+                </div>
+
+            </div>
+
+            <a href="#"
+                class="position-fixed bottom-0 end-0 m-4 rounded-circle d-flex justify-content-center align-items-center"
+                style="width:50px; height:50px; background:#e9e6df; color:#256b57; text-decoration:none;">
+                ↑
+            </a>  
+        </footer>
+
+                
+
+
+    </body>
+
+
+    <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+</html>
